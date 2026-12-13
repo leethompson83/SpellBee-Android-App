@@ -1,0 +1,6 @@
+{
+  "name": "SpellBee",
+  "description": "A kid-friendly spelling practice app with Text-to-Speech quizzes, star tracking, and a PIN-protected Parent Mode for managing weekly spelling lists locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

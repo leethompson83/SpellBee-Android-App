@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">SpellBee</string>
+
+    <!-- Home / Kid Practice Hub -->
+    <string name="home_greeting">Ready to Spell?</string>
+    <string name="home_subtitle">Pick a weekly list and collect golden stars!</string>
+    <string name="home_total_stars_cd">Total stars earned</string>
+    <string name="parent_mode_button">Parent</string>
+    <string name="parent_mode_cd">Open Parent Mode</string>
+    <string name="practice_button">Practice!</string>
+    <string name="words_count_format">%1$d words</string>
+    <string name="best_stars_format">Best: %1$d / 3 stars</string>
+    <string name="total_stars_earned_format">%1$d total stars</string>
+    <string name="empty_lists_title">No Spelling Lists Yet!</string>
+    <string name="empty_lists_subtitle">Tap Parent Mode at the top to add your weekly spelling words.</string>
+
+    <!-- Practice Mode -->
+    <string name="practice_exit_cd">Back to spelling lists</string>
+    <string name="practice_word_progress">Word %1$d of %2$d</string>
+    <string name="practice_review_banner">Bonus Review Round! Let\'s conquer missed words!</string>
+    <string name="practice_review_progress">Review %1$d of %2$d</string>
+    <string name="practice_listen_prompt">Listen carefully and spell the word</string>
+    <string name="practice_speaking_now">Speaking...</string>
+    <string name="practice_repeat_word">Repeat Word</string>
+    <string name="practice_hear_sentence">Hear in a Sentence</string>
+    <string name="practice_speed_slow">Slow</string>
+    <string name="practice_speed_normal">Normal</string>
+    <string name="practice_input_placeholder">Type spelling here...</string>
+    <string name="practice_clear_input_cd">Clear typed spelling</string>
+    <string name="practice_check_button">Check Spelling!</string>
+    <string name="practice_next_word">Next Word</string>
+    <string name="practice_see_results">See My Stars!</string>
+    <string name="practice_start_review">Practice Missed Words!</string>
+    <string name="practice_correct_headline">Awesome Job!</string>
+    <string name="practice_correct_sub">You spelled \"%1$s\" right!</string>
+    <string name="practice_missed_headline">Nice Try! Almost There!</string>
+    <string name="practice_missed_compare_yours">You typed:</string>
+    <string name="practice_missed_compare_correct">Correct spelling:</string>
+    <string name="practice_missed_requeue_note">We\'ll practice this word again at the end!</string>
+    <string name="practice_tts_unavailable">Voice audio is warming up. Tap Repeat Word to try again.</string>
+
+    <!-- Practice Summary -->
+    <string name="summary_title">Spelling Star!</string>
+    <string name="summary_subtitle_3">Amazing! You nailed almost every word on the first try!</string>
+    <string name="summary_subtitle_2">Great work! Keep practicing to earn all 3 stars!</string>
+    <string name="summary_subtitle_1">Way to stick with it! You mastered every word!</string>
+    <string name="summary_first_try_label">First-Try Score</string>
+    <string name="summary_words_mastered_label">Words Mastered</string>
+    <string name="summary_stars_earned_label">Stars Earned</string>
+    <string name="summary_practice_again">Practice Again</string>
+    <string name="summary_back_home">Back to Lists</string>
+
+    <!-- PIN Dialog -->
+    <string name="pin_create_title">Set a Parent PIN</string>
+    <string name="pin_create_subtitle">Choose a 4-digit PIN to keep Parent Mode safe from little fingers.</string>
+    <string name="pin_confirm_title">Confirm Your PIN</string>
+    <string name="pin_confirm_subtitle">Enter the same 4-digit PIN once more.</string>
+    <string name="pin_enter_title">Parent Mode</string>
+    <string name="pin_enter_subtitle">Enter your 4-digit Parent PIN</string>
+    <string name="pin_error_mismatch">PINs didn\'t match. Let\'s try again.</string>
+    <string name="pin_error_incorrect">Incorrect PIN. Please try again.</string>
+    <string name="pin_cancel">Cancel</string>
+    <string name="pin_backspace_cd">Delete last digit</string>
+    <string name="pin_clear_cd">Clear PIN</string>
+
+    <!-- Parent Mode -->
+    <string name="parent_dashboard_title">Parent Mode</string>
+    <string name="parent_exit_cd">Return to Kids Practice Mode</string>
+    <string name="parent_change_pin">Change PIN</string>
+    <string name="parent_add_list_fab">New List</string>
+    <string name="parent_edit_list_cd">Edit spelling list</string>
+    <string name="parent_delete_list_cd">Delete spelling list</string>
+    <string name="parent_delete_dialog_title">Delete Spelling List?</string>
+    <string name="parent_delete_dialog_body">This will permanently remove \"%1$s\" and its saved stars from this device.</string>
+    <string name="parent_delete_confirm">Delete</string>
+    <string name="parent_cancel">Cancel</string>
+    <string name="parent_back_to_kids">Switch to Kids Mode</string>
+    <string name="parent_empty_title">Create Your First Weekly List</string>
+    <string name="parent_empty_subtitle">Tap \"New List\" below to type or paste comma- or line-separated spelling words.</string>
+
+    <!-- List Editor -->
+    <string name="editor_new_title">New Spelling List</string>
+    <string name="editor_edit_title">Edit Spelling List</string>
+    <string name="editor_save">Save List</string>
+    <string name="editor_list_name_label">Weekly List Name</string>
+    <string name="editor_list_name_placeholder">e.g., Week 3: Animal Friends</string>
+    <string name="editor_bulk_section_title">Quick Add Words</string>
+    <string name="editor_bulk_helper">Type or paste comma-separated or line-separated words below.</string>
+    <string name="editor_bulk_placeholder">apple, elephant, rainbow\nor one word per line...</string>
+    <string name="editor_parse_add_button">Add Words to List</string>
+    <string name="editor_words_section_title">Words &amp; Optional Sentences (%1$d)</string>
+    <string name="editor_word_label">Spelling Word</string>
+    <string name="editor_sentence_label">Example sentence (optional)</string>
+    <string name="editor_sentence_placeholder">e.g., The bright rainbow appeared after the rain.</string>
+    <string name="editor_add_single_word">Add Blank Word</string>
+    <string name="editor_test_voice_cd">Preview word pronunciation</string>
+    <string name="editor_remove_word_cd">Remove word</string>
+    <string name="editor_error_empty_title">Please enter a list name.</string>
+    <string name="editor_error_no_words">Please add at least one spelling word.</string>
+
+    <!-- Sticker Reward System & Board -->
+    <string name="sticker_board_title">My Sticker Board</string>
+    <string name="sticker_board_home_cta">Decorate Board</string>
+    <string name="sticker_board_home_subtitle">Collect stars to unlock stickers and design your board!</string>
+    <string name="sticker_board_back_cd">Back to spelling lists</string>
+    <string name="sticker_board_clear_cd">Clear all stickers from board</string>
+    <string name="sticker_board_empty_hint">Tap an unlocked sticker below to add it here, then drag it anywhere!</string>
+    <string name="sticker_tray_title">Sticker Book</string>
+    <string name="sticker_unlocked_count_format">%1$d / %2$d Unlocked</string>
+    <string name="sticker_next_unlock_hint">Earn %1$d more star(s) to unlock %2$s!</string>
+    <string name="sticker_all_unlocked_hint">Amazing! You unlocked every single sticker!</string>
+    <string name="sticker_smaller_cd">Make sticker smaller</string>
+    <string name="sticker_bigger_cd">Make sticker bigger</string>
+    <string name="sticker_tilt_left_cd">Tilt sticker left</string>
+    <string name="sticker_tilt_right_cd">Tilt sticker right</string>
+    <string name="sticker_remove_cd">Remove sticker from board</string>
+    <string name="sticker_clear_dialog_title">Clear Sticker Board?</string>
+    <string name="sticker_clear_dialog_body">This takes all stickers off the board so you can start a fresh design. Your unlocked stickers stay safe!</string>
+    <string name="sticker_clear_confirm">Clear Board</string>
+    <string name="summary_new_sticker_unlocked">New Sticker Unlocked!</string>
+    <string name="summary_new_stickers_unlocked">New Stickers Unlocked!</string>
+    <string name="summary_open_sticker_board">Decorate Sticker Board!</string>
+</resources>
